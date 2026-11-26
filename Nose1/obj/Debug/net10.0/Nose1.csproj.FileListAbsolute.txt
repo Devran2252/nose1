@@ -1,0 +1,16 @@
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\bin\Debug\net10.0\Nose1.exe
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\bin\Debug\net10.0\Nose1.deps.json
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\bin\Debug\net10.0\Nose1.runtimeconfig.json
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\bin\Debug\net10.0\Nose1.dll
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\bin\Debug\net10.0\Nose1.pdb
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\obj\Debug\net10.0\Nose1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\obj\Debug\net10.0\Nose1.AssemblyInfoInputs.cache
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\obj\Debug\net10.0\Nose1.AssemblyInfo.cs
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\obj\Debug\net10.0\Nose1.csproj.CoreCompileInputs.cache
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\obj\Debug\net10.0\Nose1.dll
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\obj\Debug\net10.0\refint\Nose1.dll
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\obj\Debug\net10.0\Nose1.pdb
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\obj\Debug\net10.0\Nose1.genruntimeconfig.cache
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\obj\Debug\net10.0\ref\Nose1.dll
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\bin\Debug\net10.0\Nose1.runtimeconfig.dev.json
+C:\Users\devran.kizilkaya\Downloads\Programering 1\nose1\Nose1\obj\Debug\net10.0\Nose1.csproj.Up2Date
